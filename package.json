@@ -1,0 +1,39 @@
+{
+  "name": "nano-gateway",
+  "version": "0.1.0",
+  "description": "Minimal WebSocket gateway for agent communication",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "nano-gateway": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "websocket",
+    "gateway",
+    "agent"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@mariozechner/pi-agent-core": "0.55.3",
+    "@mariozechner/pi-ai": "0.55.4",
+    "@slack/bolt": "^4.6.0",
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
